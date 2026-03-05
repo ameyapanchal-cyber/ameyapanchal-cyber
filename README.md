@@ -1,5 +1,16 @@
 ## Hi there 👋
 
+🔐 Cybersecurity & Web Application Security Enthusiast
+
+Currently focused on learning real-world web vulnerabilities through hands-on labs and practical exploitation.
+
+Focus Areas:
+• Web Application Security
+• OWASP Top 10
+• Burp Suite
+• Vulnerability Exploitation
+• Attack Chain Analysis
+
 # 💫 About Me:
 🛠️ I’m currently working on<br>Learning Web Application Security and solving labs on PortSwigger Web Security Academy. Building a strong foundation in penetration testing and vulnerability analysis.<br><br>🤝 I’m looking to collaborate on<br>Cybersecurity projects, penetration testing labs, bug bounty research, and open-source security tools.<br><br>🆘 I’m looking for help with<br>Advanced web exploitation techniques, bug bounty methodology, and real-world penetration testing workflows.<br><br>📚 I’m currently learning<br>Web Application Security, Burp Suite, OWASP Top 10 vulnerabilities, and ethical hacking techniques.<br><br>💬 Ask me about<br>Web security labs, Burp Suite usage, XSS, CSRF, authentication vulnerabilities, and learning cybersecurity from scratch.<br><br>⚡ Fun fact<br>I enjoy breaking applications (ethically) to understand how security works and how to build more secure systems.
 
